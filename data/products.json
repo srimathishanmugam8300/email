@@ -1,0 +1,160 @@
+{
+  "chairs": [
+    {
+      "id": "P01C",
+      "name": "Office Chair",
+      "features": [
+        "Ergonomic design",
+        "Adjustable height and lumbar support",
+        "Mesh or leather options"
+      ],
+      "price_range": "$120 – $350",
+      "warranty": "2 year structural warranty",
+      "delivery": "3–7 business days"
+    },
+    {
+      "id": "P02C",
+      "name": "Dining Chair",
+      "features": [
+        "Solid wood or upholstered",
+        "Available as single or sets"
+      ],
+      "price_range": "$80 – $200 per chair",
+      "warranty": "2 year structural warranty",
+      "delivery": "3–7 business days"
+    },
+    {
+      "id": "P03C",
+      "name": "Lounge Chair",
+      "features": [
+        "Living room relaxation chair",
+        "Fabric or leather finishes"
+      ],
+      "price_range": "$250 – $600",
+      "warranty": "2 year structural warranty",
+      "delivery": "3–7 business days"
+    }
+  ],
+  "tables": [
+    {
+      "id": "P04T",
+      "name": "Dining Table",
+      "features": [
+        "Seats 4–8 people",
+        "Materials: wood, marble, engineered wood"
+      ],
+      "price_range": "$400 – $1500",
+      "warranty": "3 year structural warranty",
+      "delivery": "5–10 business days"
+    },
+    {
+      "id": "P05T",
+      "name": "Coffee Table",
+      "features": [
+        "Materials: glass, wood, metal"
+      ],
+      "price_range": "$120 – $450",
+      "warranty": "3 year structural warranty",
+      "delivery": "5–10 business days"
+    },
+    {
+      "id": "P06T",
+      "name": "Office Desk",
+      "features": [
+        "Cable management included"
+      ],
+      "price_range": "$250 – $900",
+      "warranty": "3 year structural warranty",
+      "delivery": "5–10 business days"
+    }
+  ],
+  "beds": [
+    {
+      "id": "P07B",
+      "name": "Platform Bed",
+      "features": [
+        "Minimalist wooden or upholstered frame"
+      ],
+      "price_range": "$500 – $1800",
+      "warranty": "5 year frame warranty",
+      "delivery": "7–12 business days"
+    },
+    {
+      "id": "P08B",
+      "name": "Storage Bed",
+      "features": [
+        "Includes built-in storage drawers",
+        "Suitable for compact apartments"
+      ],
+      "price_range": "$800 – $2200",
+      "warranty": "5 year frame warranty",
+      "delivery": "7–12 business days"
+    },
+    {
+      "id": "P09B",
+      "name": "Luxury Upholstered Bed",
+      "features": [
+        "Premium headboard design"
+      ],
+      "price_range": "$1200 – $3000",
+      "warranty": "5 year frame warranty",
+      "delivery": "7–12 business days"
+    }
+  ],
+  "couches": [
+    {
+      "id": "P10S",
+      "name": "Two-Seater Sofa",
+      "features": [],
+      "price_range": "$600 – $1400",
+      "warranty": "3 year frame warranty",
+      "delivery": "7–10 business days"
+    },
+    {
+      "id": "P11S",
+      "name": "Three-Seater Sofa",
+      "features": [],
+      "price_range": "$900 – $2000",
+      "warranty": "3 year frame warranty",
+      "delivery": "7–10 business days"
+    },
+    {
+      "id": "P12S",
+      "name": "Sectional Sofa",
+      "features": [
+        "Modular L-shaped sofa"
+      ],
+      "price_range": "$1500 – $3500",
+      "warranty": "3 year frame warranty",
+      "delivery": "7–10 business days"
+    }
+  ],
+  "wardrobes": [
+    {
+      "id": "P13W",
+      "name": "Sliding Door Wardrobe",
+      "features": [
+        "Space-saving design"
+      ],
+      "price_range": "$900 – $2200",
+      "warranty": "5 year structural warranty",
+      "delivery": "10–14 business days"
+    },
+    {
+      "id": "P14W",
+      "name": "Hinged Door Wardrobe",
+      "features": [],
+      "price_range": "$600 – $1600",
+      "warranty": "5 year structural warranty",
+      "delivery": "10–14 business days"
+    },
+    {
+      "id": "P15W",
+      "name": "Walk-in Wardrobe System",
+      "features": [],
+      "price_range": "$2000 – $6000",
+      "warranty": "5 year structural warranty",
+      "delivery": "10–14 business days"
+    }
+  ]
+}

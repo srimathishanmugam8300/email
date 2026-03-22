@@ -1,0 +1,12 @@
+{
+  "name": "ZERAH",
+  "address": "321, Baker Street, Bangalore-74",
+  "industry": "Furniture",
+  "product_categories": [
+    "Chairs",
+    "Tables",
+    "Beds",
+    "Couches",
+    "Wardrobes"
+  ]
+}

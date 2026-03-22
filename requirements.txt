@@ -1,0 +1,8 @@
+imap-tools
+requests
+python-dotenv
+schedule
+secure-smtplib
+email-validator
+markdown
+openpyxl
